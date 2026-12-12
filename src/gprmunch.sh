@@ -56,7 +56,7 @@ IFS=$OLD_IFS
 exec 3>&1
 exec 3>&-
 
-# Convert dependancy files to object files.
+# Convert dependency files to object files.
 object_files=`echo $dep_files | sed -e 's/\\.d\$/.o/'`
 
 # Do the real work.
